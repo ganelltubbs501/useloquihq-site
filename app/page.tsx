@@ -58,7 +58,7 @@ export default function Home() {
             <a className="btn" href="#join">
               Join the founding beta list
             </a>
-            <p className="hero-note">Free to join. No password, no card.</p>
+            <p className="hero-note">Free to join. No password, no card. Founding members get 90 days of Pro free when their spot opens.</p>
           </div>
         </section>
 
@@ -107,7 +107,7 @@ export default function Home() {
                 Get your show <span className="hl">on the wall.</span>
               </h2>
               <p className="join-intro">
-                We’re opening LoquiHQ to founding shows in small cohorts of 20 to 30, reviewed in the order people join. Tell us about your podcast and we’ll email you when it’s your turn.
+                We’re opening LoquiHQ to founding shows in cohorts of 20 to 30. Every show is reviewed by hand, in the order people join, so the list moves at the speed of a real review. When your spot opens, you get 90 days of Pro free. Tell us about your podcast and we’ll email you when it’s your turn.
               </p>
             </div>
             <WaitlistForm />
@@ -131,7 +131,7 @@ export default function Home() {
               </li>
               <li>
                 <strong>Watch your email</strong>
-                Your invitation comes by email when your cohort opens. We won’t promise a date until it’s real.
+                Your invitation comes by email when your cohort opens, and your 90 days of Pro free start the day you accept. We won’t promise a date until it’s real.
               </li>
             </ol>
           </div>
